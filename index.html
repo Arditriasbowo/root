@@ -1,268 +1,1011 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Layanan Home Visit Dokter</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Price List — HOMECARE by dr. Timothy Jusuf</title>
   <style>
     :root {
-      --primary: #0f766e;
-      --primary-dark: #115e59;
-      --bg: #f8fafc;
-      --text: #1e293b;
-      --muted: #64748b;
-      --white: #ffffff;
+      --teal-dark: #144548;
+      --teal-mid: #1f6367;
+      --mint: #c9ece8;
+      --mint-soft: #eef8f7;
+      --bg: #f6f9f9;
+      --card: #ffffff;
+      --text: #162a2c;
+      --muted: #556b6e;
+      --border: #e0eceb;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
-      background-color: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.55;
     }
 
-    header {
-      background: linear-gradient(135deg, var(--primary), #0d9488);
-      color: var(--white);
-      padding: 3rem 1.5rem;
-      text-align: center;
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
     }
 
-    header h1 {
-      font-size: 2rem;
-      margin-bottom: 0.5rem;
-    }
-
-    header p {
-      max-width: 600px;
-      margin: 0 auto 1.5rem;
-      opacity: 0.95;
-    }
-
-    .btn-hero {
-      display: inline-block;
-      background-color: var(--white);
-      color: var(--primary);
-      padding: 0.75rem 1.5rem;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: transform 0.2s;
-    }
-
-    .btn-hero:hover {
-      transform: translateY(-2px);
-    }
-
-    .container {
-      max-width: 960px;
+    .topbar-inner {
+      max-width: 1040px;
       margin: 0 auto;
-      padding: 2.5rem 1.5rem;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
     }
 
-    h2 {
-      text-align: center;
-      margin-bottom: 1.5rem;
-      color: var(--primary-dark);
+    .brand {
+      display: flex;
+      flex-direction: column;
     }
 
-    .services {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1.25rem;
-      margin-bottom: 3rem;
+    .brand-title {
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+      color: var(--teal-dark);
     }
 
-    .card {
-      background: var(--white);
-      padding: 1.5rem;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-      border-top: 4px solid var(--primary);
-    }
-
-    .card h3 {
-      margin-bottom: 0.5rem;
-      font-size: 1.1rem;
-    }
-
-    .card p {
-      font-size: 0.92rem;
+    .brand-sub {
+      font-size: 0.78rem;
       color: var(--muted);
     }
 
-    .form-section {
-      background: var(--white);
-      padding: 2rem;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-      max-width: 600px;
-      margin: 0 auto;
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
     }
 
-    .form-group {
-      margin-bottom: 1rem;
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 500;
+      padding: 4px 8px;
+      border-radius: 6px;
+      transition: color 0.15s, background 0.15s;
     }
 
-    label {
-      display: block;
+    .nav-links a:hover {
+      color: var(--teal-dark);
+      background: var(--mint-soft);
+    }
+
+    .wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--teal-dark);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.85rem;
       font-weight: 600;
-      margin-bottom: 0.35rem;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.15s;
+    }
+
+    .wa-btn:hover {
+      background: var(--teal-mid);
+      transform: translateY(-1px);
+    }
+
+    .wa-btn.outline {
+      background: transparent;
+      color: var(--teal-dark);
+      border: 1px solid var(--teal-dark);
+      padding: 6px 11px;
+      font-size: 0.8rem;
+    }
+
+    .wa-btn.outline:hover {
+      background: var(--mint-soft);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1040px;
+      margin: 24px auto 8px;
+      padding: 0 20px;
+    }
+
+    .hero-box {
+      background: linear-gradient(125deg, var(--teal-dark) 0%, var(--teal-mid) 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 28px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(201, 236, 232, 0.18);
+      color: var(--mint);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .hero p {
+      color: #d9eeec;
+      font-size: 0.92rem;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .hero-wa {
+      background: var(--mint);
+      color: var(--teal-dark);
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 9px;
+      text-decoration: none;
       font-size: 0.9rem;
     }
 
-    input, select, textarea {
-      width: 100%;
-      padding: 0.7rem;
-      border: 1px solid #cbd5e1;
-      border-radius: 6px;
-      font-size: 0.95rem;
+    .hero-wa:hover {
+      background: #b5e4df;
     }
 
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--primary);
+    .hero-num {
+      font-size: 0.8rem;
+      color: var(--mint);
     }
 
-    button[type="submit"] {
-      width: 100%;
-      background-color: var(--primary);
-      color: var(--white);
-      border: none;
-      padding: 0.85rem;
-      border-radius: 6px;
-      font-size: 1rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.2s;
+    /* Main Container */
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 16px 20px 56px;
     }
 
-    button[type="submit"]:hover {
-      background-color: var(--primary-dark);
+    section {
+      margin-top: 34px;
     }
 
-    footer {
-      text-align: center;
-      padding: 1.5rem;
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--mint);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+    }
+
+    .section-header h2 {
+      font-size: 1.25rem;
+      color: var(--teal-dark);
+      font-weight: 700;
+    }
+
+    .section-header span {
+      font-size: 0.8rem;
       color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .card-top {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    .card-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .price-list {
+      margin-top: 6px;
+      border-top: 1px dashed var(--border);
+      padding-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 0.88rem;
+    }
+
+    .item-name {
+      color: var(--text);
+    }
+
+    .price-val {
+      font-weight: 700;
+      color: var(--teal-dark);
+      white-space: nowrap;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 4px;
+    }
+
+    /* Lab & Notes */
+    .lab-list {
+      list-style: none;
+      margin-top: 6px;
       font-size: 0.85rem;
-      margin-top: 2rem;
+      color: var(--muted);
+      display: grid;
+      gap: 3px;
+    }
+
+    .lab-list li::before {
+      content: "• ";
+      color: var(--teal-mid);
+      font-weight: bold;
+    }
+
+    .info-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--teal-dark);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .info-box h3 {
+      font-size: 1rem;
+      color: var(--teal-dark);
+      margin-bottom: 10px;
+    }
+
+    .info-box ul {
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .meta-footer {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .hero-box {
+        padding: 22px 18px;
+      }
+      .hero h1 {
+        font-size: 1.35rem;
+      }
     }
   </style>
 </head>
 <body>
 
-  <header>
-    <h1>Layanan Home Visit Dokter</h1>
-    <p>Pemeriksaan medis langsung di rumah Anda. Praktis, aman, dan ditangani oleh tenaga medis berpengalaman.</p>
-    <a href="#pesan" class="btn-hero">Jadwalkan Kunjungan</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-title">HOMECARE</span>
+        <span class="brand-sub">by dr. Timothy Jusuf</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#vaksin">Vaksin</a>
+        <a href="#paket-vaksin">Paket Vaksin</a>
+        <a href="#infus">Infus &amp; Paket</a>
+        <a href="#lainnya">Layanan Lain</a>
+        <a href="#lab">Laboratorium</a>
+        <a href="#ketentuan">S&amp;K</a>
+      </nav>
+      <a class="wa-btn" href="https://wa.me/62852123123?text=Halo%20Homecare%20dr.%20Timothy%20Jusuf%2C%20saya%20ingin%20bertanya%20%2F%20reservasi%20layanan." target="_blank" rel="noopener">
+        WA: 0852123123
+      </a>
+    </div>
   </header>
 
+  <div class="hero">
+    <div class="hero-box">
+      <div>
+        <span class="hero-tag">PRICE LIST 2026</span>
+        <h1>Homecare by dr. Timothy Jusuf</h1>
+        <p>Layanan vaksinasi, infus vitamin &amp; pemulihan, serta pemeriksaan laboratorium ke rumah dengan dokter dan perawat terdaftar.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="hero-wa" href="https://wa.me/62852123123?text=Halo%20Homecare%20dr.%20Timothy%20Jusuf%2C%20saya%20ingin%20melakukan%20reservasi." target="_blank" rel="noopener">
+          Chat WhatsApp Sekarang
+        </a>
+        <span class="hero-num">No. WhatsApp: 0852123123</span>
+      </div>
+    </div>
+  </div>
+
   <main class="container">
-    <h2>Pilihan Layanan</h2>
-    <section class="services">
-      <div class="card">
-        <h3>Pemeriksaan Umum</h3>
-        <p>Konsultasi dan pemeriksaan fisik untuk keluhan demam, batuk, flu, atau nyeri ringan hingga sedang.</p>
+
+    <!-- VACCINE -->
+    <section id="vaksin">
+      <div class="section-header">
+        <h2>Vaccine</h2>
+        <span>Vaksinasi Tunggal</span>
       </div>
-      <div class="card">
-        <h3>Kontrol Rutin</h3>
-        <p>Pemantauan tekanan darah, gula darah, kolesterol, dan evaluasi pengobatan penyakit kronis.</p>
-      </div>
-      <div class="card">
-        <h3>Tindakan & Infus</h3>
-        <p>Pemberian infus vitamin, injeksi obat, perawatan luka ringan, serta pemasangan atau ganti kateter.</p>
-      </div>
-      <div class="card">
-        <h3>Cek Laboratorium</h3>
-        <p>Pengambilan sampel darah atau tes cepat langsung di rumah dengan hasil yang dilaporkan via WhatsApp.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">HPV</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Gradisil 9 (9 strain)</span><span class="price-val">Rp 2.450.000</span></div>
+              <div class="price-row"><span class="item-name">Gradisil 4 (4 strain)</span><span class="price-val">Rp 1.450.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin HPV (Gradisil 9 / Gradisil 4)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Influenza</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Vaxigrip Trivalent</span><span class="price-val">Rp 485.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Influenza — Vaxigrip Trivalent (Rp 485.000)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Pneumonia</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Prevenar (PCV 20)</span><span class="price-val">Rp 1.350.000</span></div>
+              <div class="price-row"><span class="item-name">Pneumovax (PPSV 23)</span><span class="price-val">Rp 1.050.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Pneumonia (Prevenar PCV 20 / Pneumovax PPSV 23)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Dengue (DBD)</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Qdenga</span><span class="price-val">Rp 775.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Dengue (DBD) — Qdenga (Rp 775.000)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Hepatitis</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Avaxim (Hep. A)</span><span class="price-val">Rp 695.000</span></div>
+              <div class="price-row"><span class="item-name">Twinrix (Hep. A &amp; B Combo)</span><span class="price-val">Rp 825.000</span></div>
+              <div class="price-row"><span class="item-name">Engerix (Hep. B)</span><span class="price-val">Rp 495.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Hepatitis (Avaxim / Twinrix / Engerix)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Cacar Air (Varicella Zoster)</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Varivax</span><span class="price-val">Rp 895.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Cacar Air — Varivax (Rp 895.000)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Japanese Encephalitis</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Imojev</span><span class="price-val">Rp 695.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Japanese Encephalitis — Imojev (Rp 695.000)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Cacar Api / Ular (Herpes Zoster)</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Shingrix</span><span class="price-val">Rp 2.795.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Cacar Api / Ular — Shingrix (Rp 2.795.000)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Typhoid</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Typhim VI</span><span class="price-val">Rp 545.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Typhoid — Typhim VI (Rp 545.000)">Pesan</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Meningitis</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Menactra</span><span class="price-val">Rp 875.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a class="wa-btn outline" data-wa="Vaksin Meningitis — Menactra (Rp 875.000)">Pesan</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="pesan" class="form-section">
-      <h2>Formulir Pemesanan</h2>
-      <form id="bookingForm">
-        <div class="form-group">
-          <label for="nama">Nama Pasien</label>
-          <input type="text" id="nama" required placeholder="Masukkan nama lengkap pasien">
+    <!-- VACCINE BUNDLES -->
+    <section id="paket-vaksin">
+      <div class="section-header">
+        <h2>Vaccine Bundles</h2>
+        <span>Paket Vaksin</span>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Total Airway Protection</div>
+            <div class="card-sub">Influenza + PCV 20</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.645.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Total Airway Protection (Rp 1.645.000)">Pesan</a></div>
         </div>
 
-        <div class="form-group">
-          <label for="usia">Usia (Tahun)</label>
-          <input type="number" id="usia" required placeholder="Contoh: 45">
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Airway Defense Plus</div>
+            <div class="card-sub">Influenza + PCV 21</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.725.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Airway Defense Plus (Rp 1.725.000)">Pesan</a></div>
         </div>
 
-        <div class="form-group">
-          <label for="wa">Nomor WhatsApp</label>
-          <input type="tel" id="wa" required placeholder="Contoh: 081234567890">
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Gardasil 9 Full Dose (3x)</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 7.150.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Gardasil 9 Full Dose 3x (Rp 7.150.000)">Pesan</a></div>
         </div>
 
-        <div class="form-group">
-          <label for="layanan">Pilih Layanan</label>
-          <select id="layanan" required>
-            <option value="Pemeriksaan Umum">Pemeriksaan Umum</option>
-            <option value="Kontrol Rutin">Kontrol Rutin</option>
-            <option value="Tindakan & Infus">Tindakan & Infus</option>
-            <option value="Cek Laboratorium">Cek Laboratorium</option>
-          </select>
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Gardasil 4 Full Dose (3x)</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 4.150.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Gardasil 4 Full Dose 3x (Rp 4.150.000)">Pesan</a></div>
         </div>
 
-        <div class="form-group">
-          <label for="jadwal">Rencana Tanggal & Jam Kunjungan</label>
-          <input type="datetime-local" id="jadwal" required>
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Influenza Vaccine (3 person)</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.197.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Influenza Vaccine 3 person (Rp 1.197.000)">Pesan</a></div>
         </div>
 
-        <div class="form-group">
-          <label for="alamat">Alamat Lengkap</label>
-          <textarea id="alamat" rows="2" required placeholder="Nama jalan, nomor rumah, RT/RW, patokan"></textarea>
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Hepatitis B Full Dose (3x)</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.300.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Hepatitis B Full Dose 3x (Rp 1.300.000)">Pesan</a></div>
         </div>
 
-        <div class="form-group">
-          <label for="keluhan">Keluhan Utama</label>
-          <textarea id="keluhan" rows="3" required placeholder="Jelaskan keluhan singkat pasien"></textarea>
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Twinrix Full Dose (3x)</div>
+            <div class="card-sub">Hepatitis A + B</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 2.475.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Twinrix Full Dose 3x (Rp 2.475.000)">Pesan</a></div>
         </div>
 
-        <button type="submit">Kirim Pesanan via WhatsApp</button>
-      </form>
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Hepatitis A Vaccine (Full Dose)</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 2.250.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Hepatitis A Vaccine (Rp 2.250.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Qdenga Full Dose (2x)</div>
+            <div class="card-sub">Dengue Vaccine</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.375.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Qdenga Full Dose 2x (Rp 1.375.000)">Pesan</a></div>
+        </div>
+      </div>
     </section>
+
+    <!-- INFUSION & INFUSION PACKAGE -->
+    <section id="infus">
+      <div class="section-header">
+        <h2>Infusion &amp; Infusion Package</h2>
+        <span>Infus Vitamin, Pemulihan &amp; Tambahan</span>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Immune Booster</div>
+            <div class="card-sub">Basic Multivitamin Infusion</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 520.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Infus Immune Booster (Rp 520.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Immune Booster Plus</div>
+            <div class="card-sub">Essential Multivitamin Infusion</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 820.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Infus Immune Booster Plus (Rp 820.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Immune and Energy Booster +</div>
+            <div class="card-sub">Complete Multivitamin Infusion</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 970.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Infus Immune and Energy Booster + (Rp 970.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Hangover Cure</div>
+            <div class="card-sub">Anti Hangover Therapy</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 770.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Infus Hangover Cure (Rp 770.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Travel Buddy</div>
+            <div class="card-sub">Infus 4 jenis multivitamin + Vaksin Influenza</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 950.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Paket Travel Buddy (Rp 950.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Travel Plus</div>
+            <div class="card-sub">Infus 9 jenis multivitamin + Vaksin Influenza</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 1.200.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Paket Travel Plus (Rp 1.200.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Travel Energy</div>
+            <div class="card-sub">Infus 13 jenis multivitamin + Vaksin Influenza</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 1.300.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Paket Travel Energy (Rp 1.300.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">GERD Care / Stomach Care</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 720.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Paket GERD Care / Stomach Care (Rp 720.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Fever Saver</div>
+            <div class="card-sub">Mengatasi keluhan demam / meriang dengan multivitamin lengkap.</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Start from</span><span class="price-val">Rp 770.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Paket Fever Saver (Start from Rp 770.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Flu &amp; Cough Remedy</div>
+            <div class="card-sub">Mengatasi pilek, hidung tersumbat, batuk, dan nyeri tenggorokan.</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Start from</span><span class="price-val">Rp 720.000</span></div>
+              <div class="price-row"><span class="item-name">Additional Slime Relief</span><span class="price-val">+Rp 200.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Paket Flu & Cough Remedy (Start from Rp 720.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Diarrhea Hero</div>
+            <div class="card-sub">Mengatasi nyeri/kram perut, mual, nyeri ulu hati &amp; rehidrasi multivitamin.</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Start from</span><span class="price-val">Rp 1.120.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Paket Diarrhea Hero (Start from Rp 1.120.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Pain Free</div>
+            <div class="card-sub">Mengatasi nyeri badan, kram menstruasi, atau sakit kepala.</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Start from</span><span class="price-val">Rp 620.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Paket Pain Free (Start from Rp 620.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Additional Medicine &amp; Booster</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Anti Nausea</span><span class="price-val">Rp 100.000</span></div>
+              <div class="price-row"><span class="item-name">Anti Inflammation</span><span class="price-val">Rp 100.000</span></div>
+              <div class="price-row"><span class="item-name">Pain Killer</span><span class="price-val">Rp 100.000</span></div>
+              <div class="price-row"><span class="item-name">Allergy Saver</span><span class="price-val">Rp 100.000</span></div>
+              <div class="price-row"><span class="item-name">Fever Saver (Add-on)</span><span class="price-val">Rp 150.000</span></div>
+              <div class="price-row"><span class="item-name">Stomach Protector</span><span class="price-val">Rp 150.000</span></div>
+              <div class="price-row"><span class="item-name">Vitamin D</span><span class="price-val">Rp 150.000</span></div>
+              <div class="price-row"><span class="item-name">Stomach Pain Relief</span><span class="price-val">Rp 125.000</span></div>
+              <div class="price-row"><span class="item-name">Add 1.000 mg Vit. C</span><span class="price-val">Rp 100.000</span></div>
+              <div class="price-row"><span class="item-name">Add B Complex Vit.</span><span class="price-val">Rp 100.000</span></div>
+              <div class="price-row"><span class="item-name">HighDoseVitaminD Injection</span><span class="price-val">Rp 650.000</span></div>
+              <div class="price-row"><span class="item-name">Extra Electrolyte (500 ml)</span><span class="price-val">Rp 150.000</span></div>
+              <div class="price-row"><span class="item-name">Slime Relief</span><span class="price-val">Rp 200.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Additional Medicine & Booster">Pesan</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTHER SERVICES -->
+    <section id="lainnya">
+      <div class="section-header">
+        <h2>Other Services</h2>
+        <span>Layanan Lainnya</span>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Iron Infusion Package</div>
+            <div class="card-sub">Infus zat besi langsung ke pembuluh darah untuk defisiensi zat besi / anemia defisiensi besi.</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Start from</span><span class="price-val">Rp 700.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Iron Infusion Package (Start from Rp 700.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Swab Antigen</div>
+            <div class="card-sub">Tes cepat saluran napas atas (hidung) untuk deteksi Influenza A/B dan Covid-19.</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Start from</span><span class="price-val">Rp 250.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Swab Antigen (Start from Rp 250.000)">Pesan</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LABORATORY -->
+    <section id="lab">
+      <div class="section-header">
+        <h2>Laboratory</h2>
+        <span>Pemeriksaan Laboratorium</span>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Male Pre-Marital</div>
+            <ul class="lab-list">
+              <li>Darah Lengkap</li>
+              <li>Gol. Darah &amp; Rhesus</li>
+              <li>Gula (HbA1C &amp; GDS)</li>
+              <li>HbsAg, Anti HBS</li>
+              <li>Anti HCV - Anti HIV</li>
+              <li>VDRL (Sifilis)</li>
+              <li>TPHA (Treponema Pallidum)</li>
+            </ul>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 2.500.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Male Pre-Marital (Rp 2.500.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Female Pre-Marital</div>
+            <ul class="lab-list">
+              <li>Darah Lengkap</li>
+              <li>Gol. Darah &amp; Rhesus</li>
+              <li>Gula (HbA1C &amp; GDS)</li>
+              <li>HbsAg, Anti HBS, Anti HCV - Anti HIV</li>
+              <li>VDRL (Sifilis)</li>
+              <li>IgM Toxoplasmosis, IgM Rubella, IgM CMV</li>
+            </ul>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 3.900.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Female Pre-Marital (Rp 3.900.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">General Check Up Lite</div>
+            <ul class="lab-list">
+              <li>Darah Lengkap</li>
+              <li>Fungsi Hati (SGOT, SGPT, &amp; GGT)</li>
+              <li>Fungsi Ginjal (Ur, Cr, e-GFR + Asam Urat)</li>
+              <li>Gula (HbA1C &amp; GDS)</li>
+              <li>Profil Lipid (Kol. Total, LDL, HDL, TG)</li>
+              <li>Urin Lengkap</li>
+            </ul>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 1.800.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab General Check Up Lite (Rp 1.800.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">General Check Up Premium</div>
+            <ul class="lab-list">
+              <li>Darah Lengkap</li>
+              <li>Fungsi Hati (SGOT, SGPT, &amp; GGT)</li>
+              <li>Fungsi Ginjal (Ur, Cr, e-GFR + Asam Urat)</li>
+              <li>Gula (HbA1C &amp; GDS)</li>
+              <li>Profil Lipid (Kol. Total, LDL, HDL, TG)</li>
+              <li>Urin Lengkap &amp; Vit. D 25 (OH)</li>
+            </ul>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 2.300.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab General Check Up Premium (Rp 2.300.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Happy Kidney</div>
+            <ul class="lab-list">
+              <li>Darah Lengkap</li>
+              <li>Fungsi Ginjal (Ur, Cr, e-GFR + Asam Urat)</li>
+              <li>Gula (GDS) &amp; Urin Lengkap</li>
+            </ul>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 900.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Happy Kidney (Rp 900.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Happy Liver</div>
+            <ul class="lab-list">
+              <li>Darah Lengkap</li>
+              <li>Fungsi Hati (SGOT, SGPT, &amp; GGT)</li>
+              <li>Profil Lipid (Kol. Total, LDL, HDL, TG)</li>
+            </ul>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 1.250.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Happy Liver (Rp 1.250.000)">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Allergy &amp; Fever</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Allergy (Darah Lengkap + Allergy Panel)</span><span class="price-val">Rp 2.490.000</span></div>
+              <div class="price-row"><span class="item-name">Fever (Darah Lengkap + NS-1 + Widal)</span><span class="price-val">Rp 1.000.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Allergy / Fever">Pesan</a></div>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="card-title">Additional Lab</div>
+            <div class="price-list">
+              <div class="price-row"><span class="item-name">Vit D-25oh</span><span class="price-val">Rp 650.000</span></div>
+              <div class="price-row"><span class="item-name">IgM SV I &amp; II</span><span class="price-val">Rp 1.300.000</span></div>
+              <div class="price-row"><span class="item-name">Thyroid (TSHs + fT4)</span><span class="price-val">Rp 1.200.000</span></div>
+              <div class="price-row"><span class="item-name">Alergi Atopik</span><span class="price-val">Rp 2.100.000</span></div>
+              <div class="price-row"><span class="item-name">D-Dimer</span><span class="price-val">Rp 850.000</span></div>
+              <div class="price-row"><span class="item-name">IgG H. Pylori</span><span class="price-val">Rp 1.000.000</span></div>
+              <div class="price-row"><span class="item-name">Anti-HIV</span><span class="price-val">Rp 300.000</span></div>
+            </div>
+          </div>
+          <div class="card-footer"><a class="wa-btn outline" data-wa="Additional Lab">Pesan</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SYARAT & KETENTUAN -->
+    <section id="ketentuan">
+      <div class="section-header">
+        <h2>Syarat &amp; Ketentuan</h2>
+        <span>Area &amp; Operasional</span>
+      </div>
+      <div class="info-box">
+        <h3>Ketentuan Layanan &amp; Laboratorium</h3>
+        <ul>
+          <li>Area layanan: <strong>Jakarta, Bogor, Depok, Tangerang, Bekasi, dan Bali</strong>.</li>
+          <li>Jam operasional: <strong>Senin – Minggu, pukul 08.00 – 21.00</strong>.</li>
+          <li><strong>FREE konsultasi</strong> on the spot / via WA, serta konsultasi hasil lab dengan dokter umum di bawah supervisi dokter spesialis penyakit dalam.</li>
+          <li><strong>FREE transport fee</strong> bila alamat &lt;10 km dari perwakilan tenaga medis; home service charge <strong>Rp 50.000 / alamat</strong>.</li>
+          <li>Reschedule maksimal <strong>H-1</strong> untuk reservasi hari sebelumnya, atau maksimal <strong>H-6 jam</strong> untuk reservasi hari H.</li>
+          <li>DP akan hangus apabila pembatalan (cancellation) dilakukan di luar ketentuan.</li>
+          <li>Layanan lab <strong>Pre-Marital</strong> tersedia setiap hari <strong>Selasa &amp; Rabu</strong>; layanan lab <strong>Allergy</strong> tersedia setiap hari <strong>Selasa &amp; Kamis</strong>.</li>
+          <li>Hasil beberapa pemeriksaan khusus memerlukan waktu <strong>5–7 hari kerja</strong>.</li>
+        </ul>
+
+        <div class="meta-footer">
+          <div>
+            <strong>HOMECARE by dr. Timothy Jusuf</strong><br />
+            WhatsApp: <strong>0852123123</strong>
+          </div>
+          <a class="wa-btn" href="https://wa.me/62852123123?text=Halo%20Homecare%20dr.%20Timothy%20Jusuf%2C%20saya%20ingin%20konsultasi%20%2F%20reservasi." target="_blank" rel="noopener">
+            Hubungi WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <p>&copy; 2026 Layanan Home Visit Dokter. Seluruh hak cipta dilindungi.</p>
-  </footer>
-
   <script>
-    document.getElementById('bookingForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-
-      // Ganti dengan nomor WhatsApp klinik/dokter (format kode negara tanpa +)
-      const nomorAdmin = '6281234567890';
-
-      const nama = document.getElementById('nama').value;
-      const usia = document.getElementById('usia').value;
-      const wa = document.getElementById('wa').value;
-      const layanan = document.getElementById('layanan').value;
-      const jadwal = document.getElementById('jadwal').value.replace('T', ' ');
-      const alamat = document.getElementById('alamat').value;
-      const keluhan = document.getElementById('keluhan').value;
-
-      const pesan = `Halo Dok, saya ingin memesan layanan *Home Visit Dokter*:\n\n` +
-        `• *Nama Pasien:* ${nama}\n` +
-        `• *Usia:* ${usia} tahun\n` +
-        `• *No. WA:* ${wa}\n` +
-        `• *Layanan:* ${layanan}\n` +
-        `• *Jadwal:* ${jadwal}\n` +
-        `• *Alamat:* ${alamat}\n` +
-        `• *Keluhan:* ${keluhan}`;
-
-      const url = `https://wa.me/${nomorAdmin}?text=${encodeURIComponent(pesan)}`;
-      window.open(url, '_blank');
+    const WA_NUMBER = "62852123123";
+    document.querySelectorAll("[data-wa]").forEach((btn) => {
+      const item = btn.getAttribute("data-wa");
+      const msg = encodeURIComponent(
+        `Halo Homecare dr. Timothy Jusuf, saya ingin memesan/bertanya mengenai: ${item}`
+      );
+      btn.setAttribute("href", `https://wa.me/${WA_NUMBER}?text=${msg}`);
+      btn.setAttribute("target", "_blank");
+      btn.setAttribute("rel", "noopener");
     });
   </script>
 
