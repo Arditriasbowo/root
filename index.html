@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan Home Visit Dokter</title>
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --bg: #f8fafc;
+      --text: #1e293b;
+      --muted: #64748b;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), #0d9488);
+      color: var(--white);
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+      opacity: 0.95;
+    }
+
+    .btn-hero {
+      display: inline-block;
+      background-color: var(--white);
+      color: var(--primary);
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s;
+    }
+
+    .btn-hero:hover {
+      transform: translateY(-2px);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: var(--primary-dark);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 3rem;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      border-top: 4px solid var(--primary);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .form-section {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      font-size: 0.9rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.7rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      background-color: var(--primary);
+      color: var(--white);
+      border: none;
+      padding: 0.85rem;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button[type="submit"]:hover {
+      background-color: var(--primary-dark);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Layanan Home Visit Dokter</h1>
+    <p>Pemeriksaan medis langsung di rumah Anda. Praktis, aman, dan ditangani oleh tenaga medis berpengalaman.</p>
+    <a href="#pesan" class="btn-hero">Jadwalkan Kunjungan</a>
+  </header>
+
+  <main class="container">
+    <h2>Pilihan Layanan</h2>
+    <section class="services">
+      <div class="card">
+        <h3>Pemeriksaan Umum</h3>
+        <p>Konsultasi dan pemeriksaan fisik untuk keluhan demam, batuk, flu, atau nyeri ringan hingga sedang.</p>
+      </div>
+      <div class="card">
+        <h3>Kontrol Rutin</h3>
+        <p>Pemantauan tekanan darah, gula darah, kolesterol, dan evaluasi pengobatan penyakit kronis.</p>
+      </div>
+      <div class="card">
+        <h3>Tindakan & Infus</h3>
+        <p>Pemberian infus vitamin, injeksi obat, perawatan luka ringan, serta pemasangan atau ganti kateter.</p>
+      </div>
+      <div class="card">
+        <h3>Cek Laboratorium</h3>
+        <p>Pengambilan sampel darah atau tes cepat langsung di rumah dengan hasil yang dilaporkan via WhatsApp.</p>
+      </div>
+    </section>
+
+    <section id="pesan" class="form-section">
+      <h2>Formulir Pemesanan</h2>
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="nama">Nama Pasien</label>
+          <input type="text" id="nama" required placeholder="Masukkan nama lengkap pasien">
+        </div>
+
+        <div class="form-group">
+          <label for="usia">Usia (Tahun)</label>
+          <input type="number" id="usia" required placeholder="Contoh: 45">
+        </div>
+
+        <div class="form-group">
+          <label for="wa">Nomor WhatsApp</label>
+          <input type="tel" id="wa" required placeholder="Contoh: 081234567890">
+        </div>
+
+        <div class="form-group">
+          <label for="layanan">Pilih Layanan</label>
+          <select id="layanan" required>
+            <option value="Pemeriksaan Umum">Pemeriksaan Umum</option>
+            <option value="Kontrol Rutin">Kontrol Rutin</option>
+            <option value="Tindakan & Infus">Tindakan & Infus</option>
+            <option value="Cek Laboratorium">Cek Laboratorium</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="jadwal">Rencana Tanggal & Jam Kunjungan</label>
+          <input type="datetime-local" id="jadwal" required>
+        </div>
+
+        <div class="form-group">
+          <label for="alamat">Alamat Lengkap</label>
+          <textarea id="alamat" rows="2" required placeholder="Nama jalan, nomor rumah, RT/RW, patokan"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="keluhan">Keluhan Utama</label>
+          <textarea id="keluhan" rows="3" required placeholder="Jelaskan keluhan singkat pasien"></textarea>
+        </div>
+
+        <button type="submit">Kirim Pesanan via WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Layanan Home Visit Dokter. Seluruh hak cipta dilindungi.</p>
+  </footer>
+
+  <script>
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // Ganti dengan nomor WhatsApp klinik/dokter (format kode negara tanpa +)
+      const nomorAdmin = '6281234567890';
+
+      const nama = document.getElementById('nama').value;
+      const usia = document.getElementById('usia').value;
+      const wa = document.getElementById('wa').value;
+      const layanan = document.getElementById('layanan').value;
+      const jadwal = document.getElementById('jadwal').value.replace('T', ' ');
+      const alamat = document.getElementById('alamat').value;
+      const keluhan = document.getElementById('keluhan').value;
+
+      const pesan = `Halo Dok, saya ingin memesan layanan *Home Visit Dokter*:\n\n` +
+        `• *Nama Pasien:* ${nama}\n` +
+        `• *Usia:* ${usia} tahun\n` +
+        `• *No. WA:* ${wa}\n` +
+        `• *Layanan:* ${layanan}\n` +
+        `• *Jadwal:* ${jadwal}\n` +
+        `• *Alamat:* ${alamat}\n` +
+        `• *Keluhan:* ${keluhan}`;
+
+      const url = `https://wa.me/${nomorAdmin}?text=${encodeURIComponent(pesan)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+
+</body>
+</html>
