@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Price List — HOMECARE by dr. Timothy Jusuf</title>
+  <title>Dokter Home Visite — HOMECARE by dr. Timothy Jusuf</title>
   <style>
     :root {
       --teal-dark: #144548;
@@ -293,22 +293,6 @@
       padding-top: 4px;
     }
 
-    /* Lab & Notes */
-    .lab-list {
-      list-style: none;
-      margin-top: 6px;
-      font-size: 0.85rem;
-      color: var(--muted);
-      display: grid;
-      gap: 3px;
-    }
-
-    .lab-list li::before {
-      content: "• ";
-      color: var(--teal-mid);
-      font-weight: bold;
-    }
-
     .info-box {
       background: var(--card);
       border: 1px solid var(--border);
@@ -363,11 +347,8 @@
         <span class="brand-sub">by dr. Timothy Jusuf</span>
       </div>
       <nav class="nav-links">
-        <a href="#vaksin">Vaksin</a>
-        <a href="#paket-vaksin">Paket Vaksin</a>
         <a href="#infus">Infus &amp; Paket</a>
         <a href="#lainnya">Layanan Lain</a>
-        <a href="#lab">Laboratorium</a>
         <a href="#ketentuan">S&amp;K</a>
       </nav>
       <a class="wa-btn" href="https://wa.me/62852123123?text=Halo%20Homecare%20dr.%20Timothy%20Jusuf%2C%20saya%20ingin%20bertanya%20%2F%20reservasi%20layanan." target="_blank" rel="noopener">
@@ -380,8 +361,8 @@
     <div class="hero-box">
       <div>
         <span class="hero-tag">PRICE LIST 2026</span>
-        <h1>Homecare by dr. Timothy Jusuf</h1>
-        <p>Layanan vaksinasi, infus vitamin &amp; pemulihan, serta pemeriksaan laboratorium ke rumah dengan dokter dan perawat terdaftar.</p>
+        <h1>Dokter Home Visite</h1>
+        <p>Layanan homecare ke rumah oleh dr. Timothy Jusuf beserta dokter dan perawat terdaftar untuk infus vitamin, pemulihan, dan layanan medis lainnya.</p>
       </div>
       <div class="hero-actions">
         <a class="hero-wa" href="https://wa.me/62852123123?text=Halo%20Homecare%20dr.%20Timothy%20Jusuf%2C%20saya%20ingin%20melakukan%20reservasi." target="_blank" rel="noopener">
@@ -393,242 +374,6 @@
   </div>
 
   <main class="container">
-
-    <!-- VACCINE -->
-    <section id="vaksin">
-      <div class="section-header">
-        <h2>Vaccine</h2>
-        <span>Vaksinasi Tunggal</span>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">HPV</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Gradisil 9 (9 strain)</span><span class="price-val">Rp 2.450.000</span></div>
-              <div class="price-row"><span class="item-name">Gradisil 4 (4 strain)</span><span class="price-val">Rp 1.450.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin HPV (Gradisil 9 / Gradisil 4)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Influenza</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Vaxigrip Trivalent</span><span class="price-val">Rp 485.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Influenza — Vaxigrip Trivalent (Rp 485.000)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Pneumonia</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Prevenar (PCV 20)</span><span class="price-val">Rp 1.350.000</span></div>
-              <div class="price-row"><span class="item-name">Pneumovax (PPSV 23)</span><span class="price-val">Rp 1.050.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Pneumonia (Prevenar PCV 20 / Pneumovax PPSV 23)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Dengue (DBD)</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Qdenga</span><span class="price-val">Rp 775.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Dengue (DBD) — Qdenga (Rp 775.000)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Hepatitis</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Avaxim (Hep. A)</span><span class="price-val">Rp 695.000</span></div>
-              <div class="price-row"><span class="item-name">Twinrix (Hep. A &amp; B Combo)</span><span class="price-val">Rp 825.000</span></div>
-              <div class="price-row"><span class="item-name">Engerix (Hep. B)</span><span class="price-val">Rp 495.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Hepatitis (Avaxim / Twinrix / Engerix)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Cacar Air (Varicella Zoster)</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Varivax</span><span class="price-val">Rp 895.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Cacar Air — Varivax (Rp 895.000)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Japanese Encephalitis</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Imojev</span><span class="price-val">Rp 695.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Japanese Encephalitis — Imojev (Rp 695.000)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Cacar Api / Ular (Herpes Zoster)</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Shingrix</span><span class="price-val">Rp 2.795.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Cacar Api / Ular — Shingrix (Rp 2.795.000)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Typhoid</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Typhim VI</span><span class="price-val">Rp 545.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Typhoid — Typhim VI (Rp 545.000)">Pesan</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Meningitis</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Menactra</span><span class="price-val">Rp 875.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer">
-            <a class="wa-btn outline" data-wa="Vaksin Meningitis — Menactra (Rp 875.000)">Pesan</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- VACCINE BUNDLES -->
-    <section id="paket-vaksin">
-      <div class="section-header">
-        <h2>Vaccine Bundles</h2>
-        <span>Paket Vaksin</span>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Total Airway Protection</div>
-            <div class="card-sub">Influenza + PCV 20</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.645.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Total Airway Protection (Rp 1.645.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Airway Defense Plus</div>
-            <div class="card-sub">Influenza + PCV 21</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.725.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Airway Defense Plus (Rp 1.725.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Gardasil 9 Full Dose (3x)</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 7.150.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Gardasil 9 Full Dose 3x (Rp 7.150.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Gardasil 4 Full Dose (3x)</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 4.150.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Gardasil 4 Full Dose 3x (Rp 4.150.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Influenza Vaccine (3 person)</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.197.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Influenza Vaccine 3 person (Rp 1.197.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Hepatitis B Full Dose (3x)</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.300.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Hepatitis B Full Dose 3x (Rp 1.300.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Twinrix Full Dose (3x)</div>
-            <div class="card-sub">Hepatitis A + B</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 2.475.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Twinrix Full Dose 3x (Rp 2.475.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Hepatitis A Vaccine (Full Dose)</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 2.250.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Hepatitis A Vaccine (Rp 2.250.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Qdenga Full Dose (2x)</div>
-            <div class="card-sub">Dengue Vaccine</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Harga Paket</span><span class="price-val">Rp 1.375.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Bundle Qdenga Full Dose 2x (Rp 1.375.000)">Pesan</a></div>
-        </div>
-      </div>
-    </section>
 
     <!-- INFUSION & INFUSION PACKAGE -->
     <section id="infus">
@@ -824,145 +569,6 @@
       </div>
     </section>
 
-    <!-- LABORATORY -->
-    <section id="lab">
-      <div class="section-header">
-        <h2>Laboratory</h2>
-        <span>Pemeriksaan Laboratorium</span>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Male Pre-Marital</div>
-            <ul class="lab-list">
-              <li>Darah Lengkap</li>
-              <li>Gol. Darah &amp; Rhesus</li>
-              <li>Gula (HbA1C &amp; GDS)</li>
-              <li>HbsAg, Anti HBS</li>
-              <li>Anti HCV - Anti HIV</li>
-              <li>VDRL (Sifilis)</li>
-              <li>TPHA (Treponema Pallidum)</li>
-            </ul>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 2.500.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Male Pre-Marital (Rp 2.500.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Female Pre-Marital</div>
-            <ul class="lab-list">
-              <li>Darah Lengkap</li>
-              <li>Gol. Darah &amp; Rhesus</li>
-              <li>Gula (HbA1C &amp; GDS)</li>
-              <li>HbsAg, Anti HBS, Anti HCV - Anti HIV</li>
-              <li>VDRL (Sifilis)</li>
-              <li>IgM Toxoplasmosis, IgM Rubella, IgM CMV</li>
-            </ul>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 3.900.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Female Pre-Marital (Rp 3.900.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">General Check Up Lite</div>
-            <ul class="lab-list">
-              <li>Darah Lengkap</li>
-              <li>Fungsi Hati (SGOT, SGPT, &amp; GGT)</li>
-              <li>Fungsi Ginjal (Ur, Cr, e-GFR + Asam Urat)</li>
-              <li>Gula (HbA1C &amp; GDS)</li>
-              <li>Profil Lipid (Kol. Total, LDL, HDL, TG)</li>
-              <li>Urin Lengkap</li>
-            </ul>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 1.800.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab General Check Up Lite (Rp 1.800.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">General Check Up Premium</div>
-            <ul class="lab-list">
-              <li>Darah Lengkap</li>
-              <li>Fungsi Hati (SGOT, SGPT, &amp; GGT)</li>
-              <li>Fungsi Ginjal (Ur, Cr, e-GFR + Asam Urat)</li>
-              <li>Gula (HbA1C &amp; GDS)</li>
-              <li>Profil Lipid (Kol. Total, LDL, HDL, TG)</li>
-              <li>Urin Lengkap &amp; Vit. D 25 (OH)</li>
-            </ul>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 2.300.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab General Check Up Premium (Rp 2.300.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Happy Kidney</div>
-            <ul class="lab-list">
-              <li>Darah Lengkap</li>
-              <li>Fungsi Ginjal (Ur, Cr, e-GFR + Asam Urat)</li>
-              <li>Gula (GDS) &amp; Urin Lengkap</li>
-            </ul>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 900.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Happy Kidney (Rp 900.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Happy Liver</div>
-            <ul class="lab-list">
-              <li>Darah Lengkap</li>
-              <li>Fungsi Hati (SGOT, SGPT, &amp; GGT)</li>
-              <li>Profil Lipid (Kol. Total, LDL, HDL, TG)</li>
-            </ul>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Tarif</span><span class="price-val">Rp 1.250.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Happy Liver (Rp 1.250.000)">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Allergy &amp; Fever</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Allergy (Darah Lengkap + Allergy Panel)</span><span class="price-val">Rp 2.490.000</span></div>
-              <div class="price-row"><span class="item-name">Fever (Darah Lengkap + NS-1 + Widal)</span><span class="price-val">Rp 1.000.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Lab Allergy / Fever">Pesan</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-top">
-            <div class="card-title">Additional Lab</div>
-            <div class="price-list">
-              <div class="price-row"><span class="item-name">Vit D-25oh</span><span class="price-val">Rp 650.000</span></div>
-              <div class="price-row"><span class="item-name">IgM SV I &amp; II</span><span class="price-val">Rp 1.300.000</span></div>
-              <div class="price-row"><span class="item-name">Thyroid (TSHs + fT4)</span><span class="price-val">Rp 1.200.000</span></div>
-              <div class="price-row"><span class="item-name">Alergi Atopik</span><span class="price-val">Rp 2.100.000</span></div>
-              <div class="price-row"><span class="item-name">D-Dimer</span><span class="price-val">Rp 850.000</span></div>
-              <div class="price-row"><span class="item-name">IgG H. Pylori</span><span class="price-val">Rp 1.000.000</span></div>
-              <div class="price-row"><span class="item-name">Anti-HIV</span><span class="price-val">Rp 300.000</span></div>
-            </div>
-          </div>
-          <div class="card-footer"><a class="wa-btn outline" data-wa="Additional Lab">Pesan</a></div>
-        </div>
-      </div>
-    </section>
-
     <!-- SYARAT & KETENTUAN -->
     <section id="ketentuan">
       <div class="section-header">
@@ -970,16 +576,14 @@
         <span>Area &amp; Operasional</span>
       </div>
       <div class="info-box">
-        <h3>Ketentuan Layanan &amp; Laboratorium</h3>
+        <h3>Ketentuan Layanan</h3>
         <ul>
           <li>Area layanan: <strong>Jakarta, Bogor, Depok, Tangerang, Bekasi, dan Bali</strong>.</li>
           <li>Jam operasional: <strong>Senin – Minggu, pukul 08.00 – 21.00</strong>.</li>
-          <li><strong>FREE konsultasi</strong> on the spot / via WA, serta konsultasi hasil lab dengan dokter umum di bawah supervisi dokter spesialis penyakit dalam.</li>
+          <li><strong>FREE konsultasi</strong> on the spot / via WA.</li>
           <li><strong>FREE transport fee</strong> bila alamat &lt;10 km dari perwakilan tenaga medis; home service charge <strong>Rp 50.000 / alamat</strong>.</li>
           <li>Reschedule maksimal <strong>H-1</strong> untuk reservasi hari sebelumnya, atau maksimal <strong>H-6 jam</strong> untuk reservasi hari H.</li>
           <li>DP akan hangus apabila pembatalan (cancellation) dilakukan di luar ketentuan.</li>
-          <li>Layanan lab <strong>Pre-Marital</strong> tersedia setiap hari <strong>Selasa &amp; Rabu</strong>; layanan lab <strong>Allergy</strong> tersedia setiap hari <strong>Selasa &amp; Kamis</strong>.</li>
-          <li>Hasil beberapa pemeriksaan khusus memerlukan waktu <strong>5–7 hari kerja</strong>.</li>
         </ul>
 
         <div class="meta-footer">
